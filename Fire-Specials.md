@@ -6,6 +6,7 @@ The fire people usually shoot flaming balls of lava from atop the turret towers.
 
 * Special Stat 1
 * Special Stat 2
+
 ##Fire Mortar Specialities:##
 
 COMING SOON
