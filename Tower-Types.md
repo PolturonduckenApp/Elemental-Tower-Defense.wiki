@@ -7,7 +7,7 @@ There are currently two general types of towers you can use in your defense of t
 * Shoots slowly, but each individual shot is very powerful 
 * More expensive to build
 
-#Turret/Single-Target-Tower:#
+###Turret/Single-Target-Tower:###
 
 ![Turret](https://cloud.githubusercontent.com/assets/17730200/14973169/9549c9ac-10b2-11e6-9a55-2f4270685d3c.png)
 * Targets just one enemy at a time
