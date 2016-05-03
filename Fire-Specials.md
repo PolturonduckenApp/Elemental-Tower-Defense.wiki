@@ -1,9 +1,11 @@
-#Lavathorpa: The Fire Nation#
+#Lavarynth: The Fire Nation#
 
 ##Fire Turret Specialities:##
 
-The water people use special acid raindrops as their ammo for protecting the kingdom. After being infused with the essential "darkness", the rain is able to strike down the shadow skirmishers.
+The fire people usually shoot flaming balls of lava from atop the turret towers. This ammo, once infused with the "darkness", sets the shadow enemies aflame and in pain. 
 
+* Special Stat 1
+* Special Stat 2
 ##Fire Mortar Specialities:##
 
 COMING SOON
