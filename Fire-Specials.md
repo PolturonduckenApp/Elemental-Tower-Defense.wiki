@@ -1,4 +1,4 @@
-#Lavarynth: The Fire Nation#
+#To’torewa Ahi: The Fire Nation#
 
 ##Fire Turret Specialities:##
 
