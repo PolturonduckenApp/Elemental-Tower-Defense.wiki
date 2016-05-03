@@ -6,6 +6,7 @@ There are currently two general types of towers you can use in your defense of t
 * One shot damages multiple enemies
 * Shoots slowly, but each individual shot is very powerful 
 * More expensive to build
+* See specific element pages for element-specific effects
 
 ##Turret/Single-Target-Tower:##
 
@@ -13,3 +14,4 @@ There are currently two general types of towers you can use in your defense of t
 * Targets just one enemy at a time
 * Deals small shots of damage but shoots them out quickly
 * Costs little resources to build
+* See specific element pages for element-specific effects
